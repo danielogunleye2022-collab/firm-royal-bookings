@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firm Royal Massage | Elite Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-container">
+        <div class="bg-zoom"></div>
+        <div class="gold-glow"></div>
+    </div>
+
+    <div class="wrapper">
+        <header class="hero">
+            <div class="logo">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 16L3 5L8.5 10L12 4L15.5 10L21 5L19 16H5Z" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M19 16V19H5V16" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h1 class="brand-name">FIRM ROYAL MASSAGE SERVICES</h1>
+            <p class="subtitle">Exclusive Sensual Massage Experiences</p>
+            <div class="gold-divider"></div>
+            <p class="slogan">Discreet • Luxurious • Unforgettable</p>
+        </header>
+
+        <main>
+            <div class="booking-card">
+                <h2>Booking & Confirmation Form</h2>
+                <p class="card-note">Kindly fill in your details correctly. This is a private booking confirmation agreement.</p>
+
+                <form id="bookingForm" action="security.html">
+                    <div class="agreement-line">
+                        I, <input type="text" placeholder="Full Name" required> hereby agree to meet <span class="signature">Ella</span> for <input type="number" placeholder="0" class="small-input" required> hours.
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>First Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Last Name (Optional)</label>
+                            <input type="text">
+                        </div>
+                        <div class="input-group">
+                            <label>Age</label>
+                            <input type="number" min="18" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Mobile Number</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="input-group full-width">
+                            <label>Zip Code</label>
+                            <input type="text" required>
+                        </div>
+                    </div>
+
+                    <h3 class="section-title">Select Your Booked Service</h3>
+                    <div class="service-grid">
+                        <div class="service-card" onclick="selectService(this)">
+                            <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80');"></div>
+                            <div class="service-info">
+                                <h4>Body to Body Massage</h4>
+                                <p>Premium oil relaxation session with intimate luxury touch.</p>
+                                <span class="badge">Select</span>
+                            </div>
+                        </div>
+                        <div class="service-card" onclick="selectService(this)">
+                            <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1600334129128-f8526ed95059?auto=format&fit=crop&q=80');"></div>
+                            <div class="service-info">
+                                <h4>Deep Sensual Therapy</h4>
+                                <p>Slow full-body sensual strokes designed for deep release.</p>
+                                <span class="badge">Select</span>
+                            </div>
+                        </div>
+                        <div class="service-card" onclick="selectService(this)">
+                            <div class="service-img" style="background-image: url('https://images.unsplash.com/photo-1519415510270-4a5291726c71?auto=format&fit=crop&q=80');"></div>
+                            <div class="service-info">
+                                <h4>VIP Royal Session</h4>
+                                <p>Elite experience, longer time, more intimate luxury attention.</p>
+                                <span class="badge">Select</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Proceed to Security Agreements →</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
